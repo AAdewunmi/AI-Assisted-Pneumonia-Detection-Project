@@ -44,6 +44,11 @@ uploads/
 app/static/uploads/
 app/static/overlays/
 
+# Private local review notes (do not publish)
+docs/ai-engineering-review.md
+docs/ai-ml-engineering-review.md
+docs/pneumodetect-ai-ml-research-assistant-improvement.md
+
 # Logs
 logs/
 *.log
